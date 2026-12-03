@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101827">
+  <title>Kuesioner Penelitian | Problematic Gaming Mobile Legends</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand"><span class="brand-mark">P</span><div><strong>Penelitian Psikologi</strong><small>AI Neuropsikologi</small></div></div>
+    <span class="secure">Formulir penelitian</span>
+  </header>
+
+  <main class="wrap">
+    <section class="hero">
+      <div class="eyebrow">INSTRUMEN PENELITIAN</div>
+      <h1>Problematic Gaming Mobile Legends &amp; Kontrol Inhibisi</h1>
+      <p>Hubungan Gejala Problematic Gaming Mobile Legends dengan Kontrol Inhibisi pada Dewasa Muda Usia 18–25 Tahun.</p>
+      <div class="meta"><span>Universitas Insan Cita Indonesia</span><span>•</span><span>Responden usia 18–25 tahun</span></div>
+    </section>
+
+    <div class="progress-wrap">
+      <div class="progress-label"><span id="step-label">Tahap 1 dari 4</span><span id="progress-percent">25%</span></div>
+      <div class="progress"><span id="progress-bar"></span></div>
+    </div>
+
+    <form id="survey-form" novalidate>
+      <section class="step active" data-step="0">
+        <div class="section-head"><span class="step-no">01</span><div><h2>Informasi &amp; persetujuan</h2><p>Baca informasi penelitian sebelum melanjutkan.</p></div></div>
+        <div class="notice">
+          <h3>Informasi penelitian</h3>
+          <p>Terima kasih telah meluangkan waktu sebagai responden. Penelitian ini dilakukan oleh Mahasiswa Program Studi Psikologi, Universitas Insan Cita Indonesia dalam Mata Kuliah AI Neuropsikologi.</p>
+          <p>Penelitian bertujuan mengetahui apakah tingkat gejala bermain Mobile Legends yang bermasalah berkaitan dengan kemampuan mengendalikan respons otomatis, yang diukur melalui kuesioner dan tugas Stroop berbasis komputer/smartphone.</p>
+          <h3>Kriteria partisipan</h3>
+          <ul>
+            <li>Warga Negara Indonesia (WNI).</li><li>Berusia 18–25 tahun.</li>
+            <li>Masih aktif bermain Mobile Legends dalam tiga bulan terakhir.</li>
+            <li>Memahami instruksi dalam Bahasa Indonesia.</li>
+            <li>Memiliki penglihatan warna yang memadai untuk mengerjakan tugas Stroop.</li>
+          </ul>
+          <h3>Prosedur dan kerahasiaan</h3>
+          <p>Jika memenuhi kriteria dan bersedia, Anda akan mengisi pertanyaan penyaringan, data demografi, kuesioner GAS-21, pertanyaan kondisi saat pengambilan data, kemudian mengerjakan tugas Stroop.</p>
+          <p>Identitas pribadi tidak dicantumkan dalam laporan, publikasi, atau presentasi. Data diberi kode/inisial dan digunakan untuk kepentingan akademik/penelitian. Jangan menuliskan nama lengkap, nomor identitas, alamat rumah lengkap, atau informasi pribadi lain yang tidak diminta.</p>
+          <h3>Potensi ketidaknyamanan dan hak partisipan</h3>
+          <p>Pertanyaan dapat mengajak Anda merefleksikan kebiasaan bermain gim. Tugas Stroop membutuhkan perhatian dan kecepatan respons sehingga dapat menimbulkan kelelahan ringan atau frustrasi. Keikutsertaan bersifat sukarela. Anda dapat meminta jeda, menolak, atau menghentikan partisipasi kapan saja tanpa hukuman atau konsekuensi akademik maupun pribadi.</p>
+          <h3>Kontak peneliti</h3>
+          <p><strong>Nama/Tim:</strong> Uun Uripah<br><strong>Nomor kontak:</strong> +886966278432<br><strong>Email:</strong> uunazliyah@gmail.com</p>
+        </div>
+        <fieldset class="question">
+          <legend>Saya telah membaca dan memahami informasi penelitian di atas. Keputusan saya:</legend>
+          <label class="choice"><input type="radio" name="consent" value="setuju" required><span>Saya SETUJU untuk berpartisipasi dalam penelitian ini.</span></label>
+          <label class="choice"><input type="radio" name="consent" value="tidak_setuju"><span>Saya TIDAK SETUJU untuk berpartisipasi dalam penelitian ini.</span></label>
+        </fieldset>
+        <div class="actions"><span></span><button type="button" class="primary next">Lanjutkan <span>→</span></button></div>
+      </section>
+
+      <section class="step" data-step="1">
+        <div class="section-head"><span class="step-no">02</span><div><h2>Penyaringan &amp; demografi</h2><p>Jawab sesuai keadaan Anda saat ini.</p></div></div>
+        <div class="callout">Kriteria partisipan: WNI, usia 18–25 tahun, bermain Mobile Legends dalam tiga bulan terakhir, memahami Bahasa Indonesia, dan memiliki penglihatan warna yang memadai.</div>
+        <fieldset class="question"><legend>1. Apakah Anda Warga Negara Indonesia (WNI)? <b>*</b></legend><div class="options"><label><input type="radio" name="wni" value="Ya" required> Ya</label><label><input type="radio" name="wni" value="Tidak"> Tidak</label></div></fieldset>
+        <div class="question"><label for="initials">2. Inisial Anda (misalnya AS) <b>*</b></label><input id="initials" name="initials" maxlength="8" placeholder="Contoh: AS" required></div>
+        <div class="question"><label for="age">3. Berapa usia Anda saat ini? (tahun) <b>*</b></label><input id="age" name="age" type="number" min="1" max="100" placeholder="Masukkan usia" required></div>
+        <fieldset class="question"><legend>4. Apakah Anda bermain Mobile Legends dalam tiga bulan terakhir? <b>*</b></legend><div class="options"><label><input type="radio" name="active_ml" value="Ya" required> Ya</label><label><input type="radio" name="active_ml" value="Tidak"> Tidak</label></div></fieldset>
+        <fieldset class="question"><legend>5. Apakah Anda memahami instruksi dalam Bahasa Indonesia? <b>*</b></legend><div class="options"><label><input type="radio" name="indonesian" value="Ya" required> Ya</label><label><input type="radio" name="indonesian" value="Tidak"> Tidak</label></div></fieldset>
+        <fieldset class="question"><legend>6. Apakah Anda memiliki gangguan penglihatan warna yang dapat menyulitkan membedakan warna? <b>*</b></legend><div class="options"><label><input type="radio" name="color_vision" value="Tidak" required> Tidak</label><label><input type="radio" name="color_vision" value="Ya"> Ya</label><label><input type="radio" name="color_vision" value="Tidak yakin"> Tidak yakin</label></div></fieldset>
+        <div id="screening-message" class="screening-message" hidden></div>
+        <div class="subhead">B. Data demografi</div>
+        <fieldset class="question"><legend>7. Jenis kelamin (opsional)</legend><div class="options vertical"><label><input type="radio" name="gender" value="Laki-laki"> Laki-laki</label><label><input type="radio" name="gender" value="Perempuan"> Perempuan</label><label><input type="radio" name="gender" value="Memilih untuk tidak menjawab"> Memilih untuk tidak menjawab</label><label><input type="radio" name="gender" value="Lainnya"> Lainnya</label></div><input name="gender_other" placeholder="Jika memilih lainnya, isi di sini"></fieldset>
+        <div class="question"><label for="education">8. Pendidikan terakhir/saat ini</label><select id="education" name="education"><option value="">Pilih jawaban</option><option>SMA/SMK/sederajat</option><option>Diploma</option><option>S1</option><option>S2</option><option>S3</option><option>Lainnya</option></select><input name="education_other" placeholder="Jika memilih lainnya, isi di sini"></div>
+        <div class="question"><label for="activity">9. Kegiatan utama saat ini</label><select id="activity" name="activity"><option value="">Pilih jawaban</option><option>Pelajar/mahasiswa</option><option>Bekerja</option><option>Bekerja sambil kuliah</option><option>Belum bekerja</option><option>Lainnya</option></select><input name="activity_other" placeholder="Jika memilih lainnya, isi di sini"></div>
+        <div class="question"><label for="domicile">10. Domisili saat ini (provinsi/kota; tidak perlu alamat lengkap)</label><input id="domicile" name="domicile" placeholder="Contoh: Batam, Kepulauan Riau"></div>
+        <div class="subhead">C. Informasi kebiasaan bermain Mobile Legends</div>
+        <div class="question"><label for="duration">11. Sudah berapa lama Anda bermain Mobile Legends?</label><select id="duration" name="duration"><option value="">Pilih jawaban</option><option>Kurang dari 6 bulan</option><option>6 bulan–1 tahun</option><option>Lebih dari 1–2 tahun</option><option>Lebih dari 2–3 tahun</option><option>Lebih dari 3 tahun</option></select></div>
+        <div class="question"><label for="days">12. Dalam satu minggu, biasanya berapa hari Anda bermain Mobile Legends?</label><select id="days" name="days"><option value="">Pilih jawaban</option><option>1–2 hari</option><option>3–4 hari</option><option>5–6 hari</option><option>Setiap hari</option></select></div>
+        <div class="question"><label for="hours">13. Rata-rata berapa lama Anda bermain Mobile Legends dalam satu hari ketika bermain?</label><select id="hours" name="hours"><option value="">Pilih jawaban</option><option>Kurang dari 1 jam</option><option>1–2 jam</option><option>Lebih dari 2–3 jam</option><option>Lebih dari 3–4 jam</option><option>Lebih dari 4 jam</option></select></div>
+        <fieldset class="question"><legend>14. Mode permainan yang paling sering Anda mainkan (boleh pilih lebih dari satu)</legend><div class="options vertical"><label><input type="checkbox" name="modes" value="Klasik"> Klasik</label><label><input type="checkbox" name="modes" value="Peringkat"> Peringkat</label><label><input type="checkbox" name="modes" value="Brawl"> Brawl</label><label><input type="checkbox" name="modes" value="Arcade/Mode lain"> Arcade/Mode lain</label><label><input type="checkbox" name="modes" value="Lainnya"> Lainnya</label></div><input name="modes_other" placeholder="Jika memilih lainnya, isi di sini"></fieldset>
+        <fieldset class="question"><legend>15. Apakah Anda biasanya bermain Mobile Legends bersama teman/tim?</legend><div class="options vertical"><label><input type="radio" name="team" value="Ya, lebih sering bersama teman/tim"> Ya, lebih sering bersama teman/tim</label><label><input type="radio" name="team" value="Tidak, lebih sering solo"> Tidak, lebih sering solo</label><label><input type="radio" name="team" value="Keduanya sama"> Keduanya sama</label></div></fieldset>
+        <div class="question"><label for="rank">16. Rank tertinggi yang pernah dicapai (opsional)</label><select id="rank" name="rank"><option value="">Pilih jawaban</option><option>Warrior/Elite</option><option>Master/Grandmaster</option><option>Epik</option><option>Legenda</option><option>Mythic</option><option>Mythical Honor/Glory/Immortal</option><option>Tidak ingat/tidak ingin menjawab</option></select></div>
+        <div class="actions"><button type="button" class="secondary back">← Kembali</button><button type="button" class="primary next">Lanjutkan →</button></div>
+      </section>
+
+      <section class="step" data-step="2">
+        <div class="section-head"><span class="step-no">03</span><div><h2>Kuesioner GAS-21</h2><p>Jawab berdasarkan pengalaman bermain Mobile Legends selama tiga bulan terakhir.</p></div></div>
+        <div class="callout">Pilih satu jawaban pada setiap pernyataan. Tidak ada jawaban benar atau salah. Skor ini untuk keperluan penelitian dan bukan diagnosis.</div>
+        <div class="scale-legend"><span>1 · Tidak Pernah</span><span>2 · Jarang</span><span>3 · Kadang-kadang</span><span>4 · Sering</span><span>5 · Selalu</span></div>
+        <div id="gas-questions"></div>
+        <div class="actions"><button type="button" class="secondary back">← Kembali</button><button type="button" class="primary next">Lanjutkan →</button></div>
+      </section>
+
+      <section class="step" data-step="3">
+        <div class="section-head"><span class="step-no">04</span><div><h2>Kondisi saat pengambilan data</h2><p>Isi kondisi Anda sebelum mengerjakan tugas Stroop.</p></div></div>
+        <div class="question"><label for="sleep">17. Berapa lama Anda tidur tadi malam? <b>*</b></label><select id="sleep" name="sleep" required><option value="">Pilih jawaban</option><option>Kurang dari 4 jam</option><option>4–5 jam</option><option>6–7 jam</option><option>8 jam atau lebih</option></select></div>
+        <div class="question"><label for="feeling">18. Bagaimana kondisi Anda saat ini? <b>*</b></label><select id="feeling" name="feeling" required><option value="">Pilih jawaban</option><option>Sangat segar</option><option>Cukup segar</option><option>Biasa saja</option><option>Lelah</option><option>Sangat lelah</option></select></div>
+        <fieldset class="question"><legend>19. Apakah Anda mengonsumsi kopi, teh berkafein, minuman energi, atau produk berkafein dalam 4 jam terakhir? <b>*</b></legend><div class="options"><label><input type="radio" name="caffeine" value="Ya" required> Ya</label><label><input type="radio" name="caffeine" value="Tidak"> Tidak</label></div></fieldset>
+        <fieldset class="question"><legend>20. Apakah ada kondisi yang dapat mengganggu pengerjaan tugas saat ini (misalnya suara bising, koneksi/perangkat bermasalah, atau interupsi)? <b>*</b></legend><div class="options"><label><input type="radio" name="disruption" value="Tidak" required> Tidak</label><label><input type="radio" name="disruption" value="Ya"> Ya</label></div><input name="disruption_detail" placeholder="Jika ya, jelaskan (opsional)"></fieldset>
+        <div class="notice stroop">
+          <h3>Langkah berikutnya: Stroop Task</h3>
+          <p>Anda akan melihat nama warna dengan tinta berwarna tertentu. Tugas Anda adalah menyebutkan warna tinta, bukan membaca kata.</p>
+          <p>Dokumen penelitian mengarahkan penggunaan komputer/laptop dengan keyboard yang berfungsi baik dan ruangan tenang. Tugas terdiri atas 48 percobaan, kata tampil maksimal 2.000 milidetik dengan jeda 500 milidetik antarkata.</p>
+          <p>Gunakan tombol: <strong>M</strong> = Merah, <strong>H</strong> = Hijau, <strong>B</strong> = Biru, <strong>K</strong> = Kuning. Tersedia kesempatan berlatih sebelum tugas utama.</p>
+          <a class="stroop-link" href="https://airin-psy.github.io/stroop-task-app/" target="_blank" rel="noopener">Buka Stroop Task ↗</a>
+          <small>Stroop merupakan layanan eksternal. Hasilnya perlu dicatat/digabungkan oleh peneliti sesuai prosedur penelitian.</small>
+        </div>
+        <label class="privacy-check"><input type="checkbox" id="final-confirm" required> Saya memastikan jawaban telah saya isi sesuai keadaan sebenarnya dan memahami bahwa saya dapat menghentikan partisipasi kapan saja.</label>
+        <div class="actions"><button type="button" class="secondary back">← Kembali</button><button type="submit" class="primary" id="submit-btn">Kirim jawaban</button></div>
+        <div id="submit-status" role="status" aria-live="polite"></div>
+      </section>
+    </form>
+
+    <footer>Terima kasih atas waktu, perhatian, dan kesediaan Anda berpartisipasi dalam penelitian akademik ini.</footer>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
